@@ -1,0 +1,14 @@
+# Maven
+target/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Thư mục Smart Tomcat tự tạo
+.smarttomcat/
+conf/
+logs/
+temp/
+work/
+webapps/
